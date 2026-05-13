@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+psycopg2-binary
+asyncpg
+openai
+faiss-cpu
+playwright
+beautifulsoup4
+python-dotenv
+pydantic
+aiosqlite
